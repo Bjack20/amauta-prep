@@ -1,0 +1,52 @@
+[
+ {
+  "pregunta": "¿Cuánto es 3/4 + 1/8?",
+  "opciones": [
+   "7/8",
+   "4/12",
+   "1",
+   "5/8"
+  ],
+  "correcta": 0
+ },
+ {
+  "pregunta": "¿Cuál es el sinónimo de «efímero»?",
+  "opciones": [
+   "Duradero",
+   "Antiguo",
+   "Pasajero",
+   "Brillante"
+  ],
+  "correcta": 2
+ },
+ {
+  "pregunta": "Si 2x + 6 = 20, ¿cuánto vale x?",
+  "opciones": [
+   "6",
+   "8",
+   "14",
+   "7"
+  ],
+  "correcta": 3
+ },
+ {
+  "pregunta": "¿En qué organela ocurre la fotosíntesis?",
+  "opciones": [
+   "Ribosoma",
+   "Mitocondria",
+   "Cloroplasto",
+   "Núcleo"
+  ],
+  "correcta": 2
+ },
+ {
+  "pregunta": "¿Qué número sigue? 2, 6, 12, 20, …",
+  "opciones": [
+   "28",
+   "30",
+   "32",
+   "26"
+  ],
+  "correcta": 1
+ }
+]
